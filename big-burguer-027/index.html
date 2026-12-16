@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Big burguer 027 · Hamburgueria em Vila Velha</title>
+<meta name="description" content="Feito na hora, com ingredientes selecionados e aquele capricho que você sente no primeiro pedaço. Em Vila Velha, Vila Velha.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pri: #d9480f; --sec: #3b2314; --bg: #fff8f0; --txt: #2b1a10;
+    --raio: 18px; --sombra: 0 20px 50px -20px rgba(0,0,0,.25);
+    --f-tit: 'Fraunces', Georgia, serif; --f-txt: 'Inter', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--f-txt);color:var(--txt);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1160px,92%);margin-inline:auto}
+  h1,h2,h3{font-family:var(--f-tit);line-height:1.1;letter-spacing:-.01em}
+  .demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+  .demo b{color:var(--pri)}
+
+  /* NAV */
+  nav{position:absolute;inset:auto 0;z-index:5;padding:22px 0}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .marca{display:flex;align-items:center;gap:10px;color:#fff;font-family:var(--f-tit);font-weight:800;font-size:1.25rem}
+  .marca span.ico{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pri);font-size:20px}
+  .menu{display:flex;gap:28px;color:rgba(255,255,255,.82);font-size:.95rem}
+  .menu a:hover{color:#fff}
+
+  /* HERO */
+  #hero{position:relative;overflow:hidden;color:#fff;min-height:min(820px,100vh);display:flex;align-items:center;padding:120px 0 80px;
+    background:
+      radial-gradient(900px 500px at 85% 10%, color-mix(in srgb,var(--pri) 55%, transparent), transparent 60%),
+      radial-gradient(700px 500px at 0% 100%, color-mix(in srgb,var(--pri) 30%, transparent), transparent 60%),
+      var(--sec)}
+  #hero::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+    background-image:radial-gradient(#fff 1px,transparent 1px);background-size:22px 22px}
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .selo{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.18);font-size:.9rem;margin-bottom:22px;backdrop-filter:blur(6px)}
+  .selo i{width:8px;height:8px;border-radius:50%;background:var(--pri);box-shadow:0 0 0 4px color-mix(in srgb,var(--pri) 30%,transparent)}
+  #hero h1{font-size:clamp(2.4rem,5.2vw,4.4rem);font-weight:800;margin-bottom:20px}
+  #hero h1 em{font-style:normal;color:var(--pri)}
+  #hero p.sub{font-size:clamp(1.05rem,1.6vw,1.25rem);color:rgba(255,255,255,.82);max-width:560px;margin-bottom:34px}
+  .botoes{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:14px;font-weight:600;font-size:1.02rem;transition:transform .15s, box-shadow .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-pri{background:var(--pri);color:#fff;box-shadow:0 14px 30px -10px var(--pri)}
+  .btn-sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff}
+  .prova{display:flex;align-items:center;gap:14px;margin-top:34px;color:rgba(255,255,255,.85);font-size:.95rem}
+  .estrelas{color:#fbbf24;letter-spacing:2px;font-size:1.1rem}
+  .cartao{background:rgba(255,255,255,.96);color:var(--sec);border-radius:26px;padding:28px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:rotate(1.5deg)}
+  .cartao .topo{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .cartao .avatar{width:58px;height:58px;border-radius:16px;background:var(--pri);display:grid;place-items:center;font-size:28px}
+  .cartao h3{font-size:1.25rem}
+  .cartao small{color:#6b7280}
+  .cartao ul{list-style:none;display:grid;gap:12px;margin:8px 0 20px}
+  .cartao li{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#f4f5f7;font-size:.95rem}
+  .cartao li b{margin-left:auto;color:var(--pri);font-size:.85rem}
+  .cartao .rodape{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #e5e7eb;padding-top:16px;font-size:.9rem}
+  .flutua{position:absolute;left:-26px;bottom:-22px;background:#fff;color:var(--sec);padding:12px 16px;border-radius:14px;box-shadow:var(--sombra);font-size:.88rem;display:flex;gap:10px;align-items:center;transform:rotate(-3deg)}
+  .vis{position:relative}
+
+  .foto-hero{aspect-ratio:4/5;max-height:600px;border-radius:26px;background:#222 center/cover;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:6px solid rgba(255,255,255,.9);transform:rotate(1.5deg)}
+  .galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+  .galeria div{aspect-ratio:4/3;border-radius:16px;background:#ddd center/cover}
+  @media (max-width:700px){.galeria{grid-template-columns:1fr 1fr}}
+
+  /* SEÇÕES */
+  section{padding:96px 0}
+  .tag{display:inline-block;color:var(--pri);font-weight:600;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+  .tit{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-bottom:14px}
+  .lead-txt{color:color-mix(in srgb,var(--txt) 72%,transparent);max-width:620px;font-size:1.08rem}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+  .card{background:#fff;border-radius:var(--raio);padding:28px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent);transition:transform .2s, box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+  .card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:18px;background:color-mix(in srgb,var(--pri) 14%,#fff)}
+  .card h3{font-size:1.2rem;margin-bottom:8px}
+  .card p{color:color-mix(in srgb,var(--txt) 70%,transparent);font-size:.97rem}
+
+  .sobre{background:#fff}
+  .sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .difs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .dif{padding:22px;border-radius:var(--raio);background:var(--bg)}
+  .dif h3{font-size:1.05rem;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+  .dif h3::before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pri);color:#fff;font-size:.8rem;font-family:var(--f-txt)}
+  .dif p{font-size:.93rem;color:color-mix(in srgb,var(--txt) 70%,transparent)}
+
+  .depos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:44px}
+  .depo{background:#fff;border-radius:var(--raio);padding:26px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent)}
+  .depo p{font-size:.98rem;margin:10px 0 14px}
+  .depo small{color:#6b7280}
+
+  .faq{max-width:780px;margin:40px auto 0;display:grid;gap:12px}
+  details{background:#fff;border-radius:14px;padding:20px 24px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent)}
+  summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+  summary::after{content:"+";color:var(--pri);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:12px;color:color-mix(in srgb,var(--txt) 72%,transparent)}
+
+  .local{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:stretch}
+  .local iframe{width:100%;min-height:340px;border:0;border-radius:var(--raio)}
+  .info{display:grid;gap:14px;align-content:center}
+  .info div{background:#fff;padding:18px 20px;border-radius:14px;display:flex;gap:14px;align-items:flex-start}
+
+  .final{background:var(--sec);color:#fff;text-align:center;border-radius:28px;padding:72px 24px;position:relative;overflow:hidden}
+  .final::before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--pri) 45%,transparent),transparent 55%)}
+  .final>*{position:relative}
+  .final h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:12px}
+  .final p{color:rgba(255,255,255,.8);margin-bottom:28px}
+
+  footer{padding:40px 0;text-align:center;font-size:.88rem;color:#6b7280}
+  .zap{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);z-index:20}
+  .zap svg{width:32px;height:32px;fill:#fff}
+
+  @media (max-width:900px){
+    .menu{display:none}
+    .hero-grid,.sobre-grid,.local{grid-template-columns:1fr}
+    .vis{display:none}
+    #hero{min-height:auto;padding:110px 0 70px}
+    .grid3{grid-template-columns:1fr 1fr}
+    .difs{grid-template-columns:1fr}
+    section{padding:72px 0}
+  }
+  @media (max-width:560px){ .grid3{grid-template-columns:1fr} .btn{width:100%;justify-content:center} }
+</style>
+</head>
+<body>
+<div class="demo">Demonstração gratuita criada por <b>Daniel Pimentel · Sites para negócios locais</b> para Big burguer 027 · não é o site oficial</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#hero" class="marca"><span class="ico">🍽️</span>Big burguer 027</a>
+    <div class="menu">
+      <a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#avaliacoes">Avaliações</a><a href="#local">Onde estamos</a>
+    </div>
+  </div>
+</nav>
+
+<header id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="selo"><i></i>Atendimento em Vila Velha</span>
+      <h1>Sabor que <em>faz voltar</em></h1>
+      <p class="sub">Feito na hora, com ingredientes selecionados e aquele capricho que você sente no primeiro pedaço. Em Vila Velha, Vila Velha.</p>
+      <div class="botoes">
+        <a class="btn btn-pri" href="https://wa.me/5527995742041?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Big%20burguer%20027%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+        <a class="btn btn-sec" href="#servicos">Ver serviços</a>
+      </div>
+      
+      <div class="prova">
+        <span class="estrelas">★★★★★</span>
+        <span><b>5,0</b> no Google · 9 avaliações</span>
+      </div>
+      
+    </div>
+    <div class="vis">
+      
+      <div class="foto-hero" style="background-image:url('https://lh3.googleusercontent.com/grass-cs/AABkmLf4UTprDFt21a3HyCjv1JxgkNGsDTE7RriNiNLaX9Kp_IzysOc95IacGzgv6VAT0DxIPft4bc8kBjcVGa7DKJKL6q5oiVYJefJ2XTbxTsgIzQGCRjDxNeHuPXIaKvYYOvABQlt_=w1200-h900-k-no')"></div>
+      
+      <div class="flutua"><span class="estrelas" style="font-size:.95rem">★</span><b>5,0</b> de nota dos clientes</div>
+    </div>
+  </div>
+</header>
+
+<section id="servicos">
+  <div class="wrap">
+    <span class="tag">O que fazemos</span>
+    <h2 class="tit">Serviços</h2>
+    <p class="lead-txt">Feito na hora, com ingredientes selecionados e aquele capricho que você sente no primeiro pedaço. Em Vila Velha, Vila Velha.</p>
+    <div class="grid3">
+      
+      <div class="card"><div class="ic">🍽️</div><h3>Cardápio do dia</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+      <div class="card"><div class="ic">🛵</div><h3>Delivery</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+      <div class="card"><div class="ic">🏪</div><h3>Retirada no local</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+      <div class="card"><div class="ic">📦</div><h3>Encomendas</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+      <div class="card"><div class="ic">🎉</div><h3>Eventos</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+      <div class="card"><div class="ic">🍔</div><h3>Combos</h3><p>Fale com a gente e tire suas dúvidas.</p></div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="sobre">
+  <div class="wrap sobre-grid">
+    <div>
+      <span class="tag">Quem somos</span>
+      <h2 class="tit">Sobre a Big burguer 027</h2>
+      <p class="lead-txt">Somos referência em hamburgueria em Vila Velha. Nosso compromisso é atender bem, com cuidado em cada detalhe, para você voltar sempre.</p>
+      <div class="botoes" style="margin-top:28px"><a class="btn btn-pri" href="https://wa.me/5527995742041?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Big%20burguer%20027%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a></div>
+    </div>
+    <div class="difs">
+      <div class="dif"><h3>Atendimento atencioso</h3><p>Reconhecido por quem já é cliente.</p></div><div class="dif"><h3>Boa localização</h3><p>Reconhecido por quem já é cliente.</p></div><div class="dif"><h3>Qualidade reconhecida pelos clientes</h3><p>Reconhecido por quem já é cliente.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="galeria" style="padding-top:0;background:#fff">
+  <div class="wrap">
+    <span class="tag">Nosso espaço</span>
+    <h2 class="tit">Conheça a Big burguer 027</h2>
+    <div class="galeria">
+      <div style="background-image:url('https://lh3.googleusercontent.com/grass-cs/AABkmLd24VSnTqI9NXWVXijcEm6P-OJL5sq6bPI1EjBezK3I9XFayZpMjpOoMT0Fq6SCQj1hNHC_rogNpze4inhO_KjRwk75zd4Yrme8S-PJVQPcEjl_2cjOBWlnG3so6jDpMESGHsnAbQ=w1200-h900-k-no')"></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <span class="tag">Quem já é cliente</span>
+    <h2 class="tit">O que dizem no Google</h2>
+    <div class="depos">
+      <div class="depo"><span class="estrelas">★★★★★</span><p>“O lanche é super suculento, o local é bem organizado e limpo e o atendimento é de primeira.”</p><small>Avaliação pública no Google</small></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap" style="text-align:center">
+    <span class="tag">Dúvidas</span>
+    <h2 class="tit">Perguntas frequentes</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>Onde vocês ficam?</summary><p>Divino Espírito Santo, Vila Velha - ES, 29107-240</p></details><details><summary>Como faço para agendar ou pedir?</summary><p>É só chamar no WhatsApp pelo botão desta página.</p></details><details><summary>Quais formas de pagamento?</summary><p>Consulte pelo WhatsApp as opções disponíveis.</p></details><details><summary>Atendem em quais horários?</summary><p>Chame no WhatsApp para confirmar os horários.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="local" style="padding-top:0">
+  <div class="wrap local">
+    <div class="info">
+      <span class="tag">Onde estamos</span>
+      <h2 class="tit">Venha nos visitar</h2>
+      <div><span>📍</span><span>Divino Espírito Santo, Vila Velha - ES, 29107-240</span></div>
+      <div><span>📞</span><span>027995742041</span></div>
+      <div><span>💬</span><a href="https://wa.me/5527995742041?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Big%20burguer%20027%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" style="color:var(--pri);font-weight:600">Chamar no WhatsApp</a></div>
+    </div>
+    <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Big%20burguer%20027%2C%20Divino%20Esp%C3%ADrito%20Santo%2C%20Vila%20Velha%20-%20ES%2C%2029107-240&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap final">
+    <h2>Vamos conversar?</h2>
+    <p>Chame no WhatsApp e seja atendido rapidinho.</p>
+    <a class="btn btn-pri" href="https://wa.me/5527995742041?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Big%20burguer%20027%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+  </div>
+</section>
+
+<footer>© 2026 Big burguer 027 · Vila Velha - ES<br>Demonstração por Daniel Pimentel · Sites para negócios locais</footer>
+
+<a class="zap" href="https://wa.me/5527995742041?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Big%20burguer%20027%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+</body>
+</html>
