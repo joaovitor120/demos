@@ -1,428 +1,380 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Espaço das meninas JP · Esmalteria em Jardim da Penha</title>
-<meta name="description" content="Cuide das suas unhas perto de casa ou do trabalho, com um atendimento que escuta suas preferências.">
-<meta name="theme-color" content="#613348">
-<link rel="icon" href="logo.jpg">
-<link rel="apple-touch-icon" href="logo.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Espaço das Meninas · Jardim da Penha, Vitória</title>
+<meta name="description" content="Espaço das Meninas, salão de beleza no Edifício Garden Center, em Jardim da Penha, Vitória. Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#f6f1ea">
+<meta property="og:title" content="Espaço das Meninas · Jardim da Penha, Vitória">
+<meta property="og:description" content="Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta property="og:image" content="img/placa.webp">
+<link rel="icon" href="img/logo-mini.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/logo.webp">
 <style>
-  :root{
-    --pri: #B56B83; --sec: #613348; --bg: #FFF6F8; --txt: #30242B;
-    --raio: 20px; --sombra: 0 24px 60px -24px rgba(0,0,0,.28);
-    --f-tit: 'Playfair Display', Georgia, serif; --f-txt: 'Inter', system-ui, sans-serif;
-    --ease: cubic-bezier(.22,1,.36,1);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--f-txt);color:var(--txt);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{width:min(1180px,92%);margin-inline:auto}
-  h1,h2,h3{font-family:var(--f-tit);line-height:1.08;letter-spacing:-.015em}
-  .demo{position:relative;z-index:30;background:#0b0b0c;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
-  .demo b{color:var(--pri)}
+:root{
+  --ivory:#f6f1ea; --ivory-2:#efe7dc; --sand:#e6d9c8; --blush:#ead7cf;
+  --ink:#2a2622; --ink-soft:#6b625a; --sage:#2f3d33; --sage-2:#3d4f42; --sage-soft:#8ea08f;
+  --gold:#b8914f; --gold-hi:#d9b977; --gold-lo:#8c6a33;
+  --serif:"Cormorant Garamond", "Didot", Georgia, serif;
+  --sans:"Jost", system-ui, -apple-system, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1); --silk:cubic-bezier(.65,0,.35,1);
+  --pad:clamp(22px,5vw,80px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold-hi);color:var(--ink)}
 
-  /* NAV */
-  nav{position:fixed;top:34px;left:0;right:0;z-index:25;padding:18px 0;transition:background .4s var(--ease),padding .4s var(--ease),top .4s var(--ease),box-shadow .4s}
-  nav.rolou{top:0;padding:10px 0;background:color-mix(in srgb,var(--sec) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .marca{display:flex;align-items:center;gap:12px;color:#fff;font-family:var(--f-tit);font-weight:800;font-size:1.15rem;max-width:60%}
-  .marca span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .logo{flex:none;width:46px;height:46px;border-radius:14px;object-fit:cover;background:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.5);border:2px solid rgba(255,255,255,.85);transition:transform .4s var(--ease),width .4s,height .4s}
-  nav.rolou .logo{width:40px;height:40px}
-  .marca:hover .logo{transform:rotate(-6deg) scale(1.06)}
-  .menu{display:flex;gap:30px;color:rgba(255,255,255,.82);font-size:.95rem;align-items:center}
-  .menu a{position:relative}
-  .menu a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--pri);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-  .menu a:hover{color:#fff}
-  .menu a:hover::after{transform:scaleX(1)}
-  .menu .btn-nav{padding:10px 18px;border-radius:12px;background:var(--pri);color:#fff;font-weight:600}
-  .menu .btn-nav::after{display:none}
+/* papel e luz */
+.paper{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glow{position:fixed;width:60vmax;height:60vmax;border-radius:50%;pointer-events:none;z-index:0;filter:blur(60px);opacity:.55;background:radial-gradient(circle,rgba(217,185,119,.35),rgba(234,215,207,.25) 45%,transparent 70%);top:-20vmax;right:-20vmax;animation:float 18s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(-12vmax,18vmax)}}
 
-  /* HERO */
-  #hero{position:relative;overflow:hidden;color:#fff;min-height:min(860px,100vh);display:flex;align-items:center;padding:150px 0 90px;background:var(--sec);isolation:isolate}
-  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:-1;will-change:transform}
-  .b1{width:620px;height:620px;background:var(--pri);top:-180px;right:-120px;animation:flutuar 16s ease-in-out infinite}
-  .b2{width:460px;height:460px;background:color-mix(in srgb,var(--pri) 60%,#fff);bottom:-200px;left:-140px;opacity:.28;animation:flutuar 20s ease-in-out infinite reverse}
-  .b3{width:300px;height:300px;background:color-mix(in srgb,var(--pri) 40%,var(--sec));top:40%;left:42%;opacity:.35;animation:flutuar 13s ease-in-out infinite}
-  @keyframes flutuar{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-30px) scale(1.08)}66%{transform:translate(-30px,25px) scale(.95)}}
-  #hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.08;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
-  .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
-  .selo{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.9rem;margin-bottom:24px;backdrop-filter:blur(6px)}
-  .selo img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#fff}
-  .selo i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:ping 2s infinite}
-  @keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}80%,100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
-  #hero h1{font-size:clamp(2.5rem,5.4vw,4.6rem);font-weight:800;margin-bottom:22px}
-  #hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff),var(--pri));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brilho 5s linear infinite}
-  @keyframes brilho{to{background-position:200% center}}
-  #hero p.sub{font-size:clamp(1.05rem,1.6vw,1.25rem);color:rgba(255,255,255,.82);max-width:560px;margin-bottom:36px}
-  .botoes{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-  .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:14px;font-weight:600;font-size:1.02rem;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-  .btn:hover{transform:translateY(-3px)}
-  .btn-pri{background:var(--pri);color:#fff;box-shadow:0 16px 34px -12px var(--pri)}
-  .btn-pri::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:reflexo 4s ease-in-out infinite 2s}
-  @keyframes reflexo{0%,70%{left:-120%}100%{left:160%}}
-  .btn-sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff}
-  .btn-sec:hover{background:rgba(255,255,255,.16)}
-  .prova{display:flex;align-items:center;gap:14px;margin-top:36px;color:rgba(255,255,255,.85);font-size:.95rem}
-  .estrelas{color:#fbbf24;letter-spacing:2px;font-size:1.1rem}
+/* cursor suave */
+.cur{position:fixed;top:0;left:0;z-index:100;pointer-events:none;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--gold);opacity:0;mix-blend-mode:multiply;transition:opacity .4s,width .6s var(--ease),height .6s var(--ease),margin .6s var(--ease),background .6s;display:none}
+.cur.hover{width:64px;height:64px;margin:-32px;background:rgba(184,145,79,.25)}
+@media (hover:hover) and (pointer:fine){.cur{display:block}}
 
-  /* entrada do hero em sequência */
-  .entra{opacity:0;transform:translateY(26px);animation:entra .9s var(--ease) forwards}
-  .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.5s}
-  @keyframes entra{to{opacity:1;transform:none}}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px var(--pad);opacity:0;transition:background .8s,padding .8s,box-shadow .8s}
+.nav.solid{background:rgba(246,241,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px var(--pad);box-shadow:0 1px 0 rgba(184,145,79,.2)}
+.nav .brand{display:flex;align-items:center;gap:14px}
+.nav .brand img{filter:saturate(.42) sepia(.22);width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 1px rgba(184,145,79,.4)}
+.nav .brand span{font-family:var(--serif);font-size:22px;font-style:italic;letter-spacing:.02em}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft)}
+.nav ul a{background:linear-gradient(var(--gold),var(--gold)) left bottom/0 1px no-repeat;padding-bottom:4px;transition:background-size .7s var(--ease),color .4s}
+.nav ul a:hover{background-size:100% 1px;color:var(--ink)}
+@media(max-width:900px){.nav ul{display:none}.nav .brand span{font-size:19px}}
 
-  .vis{position:relative}
-  .moldura{position:relative;transform:rotate(1.5deg);transition:transform .6s var(--ease)}
-  .vis:hover .moldura{transform:rotate(0) scale(1.01)}
-  .foto-hero{aspect-ratio:4/5;max-height:600px;border-radius:28px;background:#222 center/cover;box-shadow:0 40px 90px -30px rgba(0,0,0,.7);border:6px solid rgba(255,255,255,.92)}
-  .cartao{background:rgba(255,255,255,.97);color:var(--sec);border-radius:28px;padding:30px;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
-  .cartao .topo{display:flex;align-items:center;gap:16px;margin-bottom:22px}
-  .cartao .topo img{width:72px;height:72px;border-radius:20px;object-fit:cover;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
-  .cartao h3{font-size:1.25rem}
-  .cartao small{color:#6b7280}
-  .cartao ul{list-style:none;display:grid;gap:12px;margin:8px 0 20px}
-  .cartao li{display:flex;gap:12px;align-items:center;padding:13px 15px;border-radius:14px;background:#f4f5f7;font-size:.95rem;transition:transform .3s var(--ease),background .3s}
-  .cartao li:hover{transform:translateX(6px);background:color-mix(in srgb,var(--pri) 10%,#fff)}
-  .cartao li b{margin-left:auto;color:var(--pri);font-size:.85rem}
-  .cartao .rodape{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #e5e7eb;padding-top:16px;font-size:.9rem;gap:10px}
-  .selo-logo{position:absolute;right:-18px;top:-22px;width:104px;height:104px;border-radius:28px;background:#fff center/cover;border:5px solid #fff;box-shadow:0 24px 50px -16px rgba(0,0,0,.6);overflow:hidden;animation:boia 6s ease-in-out infinite}
-  .selo-logo img{width:100%;height:100%;object-fit:cover}
-  .flutua{position:absolute;left:-28px;bottom:-24px;background:#fff;color:var(--sec);padding:14px 18px;border-radius:16px;box-shadow:var(--sombra);font-size:.9rem;display:flex;gap:10px;align-items:center;animation:boia 7s ease-in-out infinite 1s}
-  @keyframes boia{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+.btn{position:relative;display:inline-flex;align-items:center;gap:14px;padding:17px 34px;border-radius:999px;background:var(--sage);color:var(--ivory);font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;overflow:hidden;isolation:isolate;transition:color .6s}
+.btn::before{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);transition:width .8s var(--ease),height .8s var(--ease);z-index:-1}
+.btn:hover::before{width:340px;height:340px}
+.btn svg{width:15px;height:15px;transition:transform .7s var(--ease)} .btn:hover svg{transform:translateX(4px)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--gold);padding:12px 24px}
+.btn.line:hover{color:var(--ivory)}
 
-  /* faixa de serviços correndo */
-  .faixa{background:var(--pri);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--f-tit);font-weight:700;font-size:1.1rem}
-  .faixa .trilho{display:inline-flex;gap:48px;animation:corre 32s linear infinite;padding-left:48px}
-  .faixa span{display:inline-flex;gap:14px;align-items:center}
-  @keyframes corre{to{transform:translateX(-50%)}}
+/* abertura: íris + anel dourado */
+.iris{position:fixed;inset:0;z-index:80;background:var(--ivory);display:grid;place-items:center;pointer-events:none}
+.iris svg{width:min(64vw,420px);overflow:visible}
+.iris circle{fill:none;stroke:var(--gold);stroke-width:1.2}
+.iris .name{position:absolute;font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,30px);color:var(--ink-soft);letter-spacing:.3em;opacity:0}
 
-  /* números */
-  .numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:48px;position:relative;z-index:3}
-  .num{background:#fff;border-radius:var(--raio);padding:26px 24px;box-shadow:var(--sombra);text-align:center}
-  .num strong{display:block;font-family:var(--f-tit);font-size:2.4rem;line-height:1;color:var(--sec)}
-  .num strong em{font-style:normal;color:var(--pri)}
-  .num small{color:#6b7280;font-size:.92rem}
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(30px,5vw,80px);padding:120px var(--pad) 80px;overflow:hidden;z-index:1}
+.hero .copy{position:relative;z-index:2}
+.eyebrow{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold-lo);display:inline-flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(60px,9.4vw,150px);line-height:.92;letter-spacing:-.01em;margin:26px 0 26px}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l > span{display:block;transform:translateY(110%)}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:300}
+.hero p.sub{font-size:clamp(17px,1.4vw,20px);color:var(--ink-soft);max-width:470px;opacity:0}
+.hero .meta{display:flex;flex-wrap:wrap;align-items:center;gap:20px 34px;margin-top:40px;opacity:0}
+.stars{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink-soft);letter-spacing:.06em}
+.stars b{font-family:var(--serif);font-size:38px;font-weight:400;color:var(--ink);line-height:1}
+.stars i{font-style:normal;color:var(--gold);letter-spacing:.18em}
+.hero .seal{position:relative;justify-self:center;width:min(42vw,560px);aspect-ratio:1}
+.hero .seal .disc{position:absolute;inset:8%;border-radius:50%;overflow:hidden;box-shadow:0 40px 90px -30px rgba(47,61,51,.45),0 0 0 1px rgba(184,145,79,.35);clip-path:circle(0% at 50% 50%)}
+.hero .seal .disc img{width:100%;height:100%;object-fit:cover;filter:saturate(.42) sepia(.22) brightness(1.04) contrast(1.02)}
+.hero .seal svg.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hero .seal svg.ring circle{fill:none;stroke:var(--gold);stroke-width:.6}
+.hero .seal svg.ring text{font-family:var(--sans);font-size:5.2px;letter-spacing:2.6px;text-transform:uppercase;fill:var(--gold-lo)}
+.hero .seal .orbit{transform-origin:50% 50%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:110px;text-align:left}.hero .seal{order:-1;width:min(78vw,380px);margin-top:10px}}
 
-  /* SEÇÕES */
-  section{padding:104px 0}
-  .tag{display:inline-flex;align-items:center;gap:10px;color:var(--pri);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
-  .tag::before{content:"";width:26px;height:2px;background:var(--pri)}
-  .tit{font-size:clamp(2rem,3.6vw,3rem);margin-bottom:16px}
-  .lead-txt{color:color-mix(in srgb,var(--txt) 72%,transparent);max-width:640px;font-size:1.08rem}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
-  .card{position:relative;overflow:hidden;background:#fff;border-radius:var(--raio);padding:30px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent);transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
-  .card::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 12%,transparent),transparent 60%);opacity:0;transition:opacity .45s}
-  .card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -28px color-mix(in srgb,var(--pri) 70%,#000);border-color:color-mix(in srgb,var(--pri) 40%,transparent)}
-  .card:hover::before{opacity:1}
-  .card>*{position:relative}
-  .card .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:27px;margin-bottom:20px;background:color-mix(in srgb,var(--pri) 14%,#fff);transition:transform .45s var(--ease)}
-  .card:hover .ic{transform:scale(1.12) rotate(-8deg)}
-  .card h3{font-size:1.22rem;margin-bottom:8px}
-  .card p{color:color-mix(in srgb,var(--txt) 70%,transparent);font-size:.97rem}
+/* seções */
+.wrap{max-width:1300px;margin:0 auto;padding:0 var(--pad);position:relative;z-index:1}
+.scene{position:relative;padding:clamp(100px,14vw,190px) 0}
+.h2{font-family:var(--serif);font-weight:300;font-size:clamp(44px,6.4vw,100px);line-height:1;letter-spacing:-.01em}
+.h2 em{font-style:italic;color:var(--gold)}
+.lead{font-size:clamp(16px,1.3vw,19px);color:var(--ink-soft);max-width:540px}
+.ln{display:block;overflow:hidden;padding-bottom:.08em}
+.ln>span{display:block;transform:translateY(110%)}
+.soft{opacity:0;transform:translateY(40px)}
 
-  .sobre{background:#fff}
-  .sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-  .difs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  .dif{padding:24px;border-radius:var(--raio);background:var(--bg);transition:transform .4s var(--ease),box-shadow .4s}
-  .dif:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
-  .dif h3{font-size:1.05rem;margin-bottom:6px;display:flex;gap:10px;align-items:center}
-  .dif h3::before{content:"✓";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pri);color:#fff;font-size:.8rem;font-family:var(--f-txt)}
-  .dif p{font-size:.93rem;color:color-mix(in srgb,var(--txt) 70%,transparent)}
+/* manifesto em fundo verde */
+.green{background:var(--sage);color:var(--ivory);overflow:hidden}
+.green::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 60% 50% at 10% 20%,rgba(142,160,143,.35),transparent 70%),
+  radial-gradient(ellipse 50% 60% at 90% 80%,rgba(61,79,66,.9),transparent 70%),
+  repeating-radial-gradient(circle at 30% 120%,rgba(255,255,255,.025) 0 2px,transparent 2px 9px)}
+.green .eyebrow{color:var(--gold-hi)}
+.green .lead{color:#cfd6cc}
+.green .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,120px);align-items:center}
+.green .quoteBig{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(34px,4.6vw,70px);line-height:1.08}
+.green .quoteBig .w{opacity:.15;transition:opacity .4s}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 0 0 1px rgba(217,185,119,.4)}
+.arch img{width:100%;height:120%;object-fit:cover;filter:saturate(.8) sepia(.1)}
+.arch::after{content:"";position:absolute;inset:12px;border-radius:999px 999px 0 0;border:1px solid rgba(217,185,119,.5);pointer-events:none}
+@media(max-width:900px){.green .grid{grid-template-columns:1fr}.arch{max-width:420px}}
 
-  .galeria{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:220px;gap:16px;margin-top:40px}
-  .galeria a{position:relative;border-radius:18px;overflow:hidden;background:#ddd}
-  .galeria a:first-child{grid-row:span 2}
-  .galeria.poucas{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));grid-auto-rows:300px}
-  .galeria.poucas a:first-child{grid-row:auto}
-  .galeria a div{position:absolute;inset:0;background:center/cover;transition:transform .9s var(--ease)}
-  .galeria a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.45));opacity:0;transition:opacity .5s}
-  .galeria a:hover div{transform:scale(1.1)}
-  .galeria a:hover::after{opacity:1}
-  .galeria a:hover{box-shadow:var(--sombra)}
+/* cuidados (serviços) */
+.cares .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cards{margin-top:clamp(50px,6vw,80px);display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{position:relative;padding:40px 30px 36px;background:var(--ivory-2);border-radius:220px 220px 18px 18px;text-align:center;overflow:hidden;transition:transform .9s var(--ease),box-shadow .9s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(217,185,119,.18),transparent 60%);opacity:0;transition:opacity .8s}
+.card:hover{transform:translateY(-10px);box-shadow:0 30px 60px -30px rgba(47,61,51,.35)}
+.card:hover::before{opacity:1}
+.card .ic{width:64px;height:64px;margin:20px auto 26px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;position:relative}
+.card .ic svg{width:28px;height:28px;stroke:var(--gold-lo);fill:none;stroke-width:1.2}
+.card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;margin-bottom:10px;position:relative}
+.card p{font-size:15px;color:var(--ink-soft);position:relative}
+.note{margin-top:26px;font-size:12px;color:var(--ink-soft);letter-spacing:.04em;opacity:.8}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
 
-  /* carrossel de avaliações */
-  .carrossel{position:relative;max-width:820px;margin:44px auto 0;overflow:hidden}
-  .slides{display:flex;transition:transform .8s var(--ease)}
-  .depo{flex:0 0 100%;padding:44px 48px;background:#fff;border-radius:26px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent);text-align:center;position:relative}
-  .depo::before{content:"“";position:absolute;top:-10px;left:28px;font-family:Georgia,serif;font-size:9rem;line-height:1;color:color-mix(in srgb,var(--pri) 20%,transparent)}
-  .depo p{font-size:1.18rem;margin:14px 0 18px;position:relative}
-  .depo small{color:#6b7280}
-  .pontos{display:flex;justify-content:center;gap:10px;margin-top:22px}
-  .pontos button{width:10px;height:10px;border-radius:999px;border:0;background:color-mix(in srgb,var(--txt) 20%,transparent);cursor:pointer;transition:width .4s var(--ease),background .4s}
-  .pontos button.ativo{width:30px;background:var(--pri)}
+/* números */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;padding:clamp(70px,9vw,120px) 0;border-top:1px solid rgba(184,145,79,.3);border-bottom:1px solid rgba(184,145,79,.3)}
+.nums .n{font-family:var(--serif);font-weight:300;font-size:clamp(70px,9vw,130px);line-height:1;color:var(--sage)}
+.nums .n em{color:var(--gold)}
+.nums small{display:block;margin-top:10px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-soft)}
+@media(max-width:760px){.nums{grid-template-columns:1fr;gap:50px}}
 
-  .faq{max-width:800px;margin:44px auto 0;display:grid;gap:12px}
-  details{background:#fff;border-radius:16px;padding:20px 24px;border:1px solid color-mix(in srgb,var(--txt) 8%,transparent);transition:box-shadow .3s,border-color .3s}
-  details[open]{box-shadow:var(--sombra);border-color:color-mix(in srgb,var(--pri) 35%,transparent)}
-  summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--pri);font-size:1.4rem;line-height:1;transition:transform .3s var(--ease)}
-  details[open] summary::after{transform:rotate(45deg)}
-  details p{margin-top:12px;color:color-mix(in srgb,var(--txt) 72%,transparent);animation:entra .5s var(--ease)}
+/* placa / galeria */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:clamp(50px,6vw,80px)}
+.duo figure{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1;cursor:zoom-in}
+.duo figure:nth-child(2){margin-top:clamp(40px,8vw,120px)}
+.duo img{filter:saturate(.7) sepia(.1);width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease)}
+.duo figure:hover img{transform:scale(1.03)}
+.duo figcaption{position:absolute;left:20px;bottom:18px;padding:8px 16px;border-radius:999px;background:rgba(246,241,234,.9);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+@media(max-width:700px){.duo{grid-template-columns:1fr}.duo figure:nth-child(2){margin-top:0}}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(42,38,34,.92);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .7s var(--ease)}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:88vw;max-height:86vh;border-radius:18px;transform:scale(.95);transition:transform .9s var(--ease)}
+.lb.open img{transform:none}
+.lb button{position:absolute;top:24px;right:24px;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:18px}
 
-  .local{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:stretch}
-  .local iframe{width:100%;min-height:360px;border:0;border-radius:var(--raio);box-shadow:var(--sombra)}
-  .info{display:grid;gap:14px;align-content:center}
-  .info div{background:#fff;padding:18px 20px;border-radius:14px;display:flex;gap:14px;align-items:flex-start;transition:transform .3s var(--ease)}
-  .info div:hover{transform:translateX(6px)}
+/* local */
+.loc .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:stretch}
+.loc dl{margin-top:40px;display:grid;gap:24px}
+.loc dt{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-lo);margin-bottom:4px}
+.loc dd{font-size:18px}
+.loc dd a{background:linear-gradient(var(--gold),var(--gold)) left bottom/100% 1px no-repeat;padding-bottom:2px}
+.map{position:relative;min-height:470px;border-radius:300px 300px 24px 24px;overflow:hidden;box-shadow:0 0 0 1px rgba(184,145,79,.35)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) sepia(.35) contrast(.92) brightness(1.04)}
+@media(max-width:900px){.loc .grid{grid-template-columns:1fr}.map{min-height:380px;border-radius:200px 200px 20px 20px}}
 
-  .final{background:var(--sec);color:#fff;text-align:center;border-radius:32px;padding:80px 24px;position:relative;overflow:hidden;isolation:isolate}
-  .final::before{content:"";position:absolute;inset:-50%;z-index:-1;background:conic-gradient(from 0deg,transparent,color-mix(in srgb,var(--pri) 55%,transparent),transparent 40%);animation:gira 14s linear infinite}
-  .final::after{content:"";position:absolute;inset:2px;z-index:-1;border-radius:30px;background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--pri) 35%,var(--sec)),var(--sec) 70%)}
-  @keyframes gira{to{transform:rotate(360deg)}}
-  .final img{width:84px;height:84px;border-radius:24px;object-fit:cover;margin:0 auto 22px;border:4px solid rgba(255,255,255,.9);background:#fff}
-  .final h2{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:12px}
-  .final p{color:rgba(255,255,255,.8);margin-bottom:30px}
+/* final */
+.fin{text-align:center;background:linear-gradient(180deg,var(--ivory),var(--blush));overflow:hidden}
+.fin .mono{filter:saturate(.42) sepia(.22);width:clamp(120px,14vw,180px);margin:0 auto 40px;border-radius:50%;box-shadow:0 0 0 1px rgba(184,145,79,.4),0 30px 60px -30px rgba(47,61,51,.4)}
+.fin .h2{font-size:clamp(50px,8vw,128px)}
+.fin .lead{margin:24px auto 44px}
 
-  footer{padding:44px 0;text-align:center;font-size:.88rem;color:#6b7280}
-  footer .marca-rod{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-tit);font-weight:800;color:var(--sec);font-size:1.05rem;margin-bottom:10px}
-  footer .marca-rod img{width:40px;height:40px;border-radius:12px;object-fit:cover}
+footer{background:var(--sage);color:#cfd6cc;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:44px var(--pad);font-size:12px;letter-spacing:.06em}
+footer .b{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ivory)}
+footer .sig b{color:var(--gold-hi);font-weight:400}
 
-  .zap{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);z-index:20;animation:pulsa 2.2s infinite;transition:transform .3s var(--ease)}
-  .zap:hover{transform:scale(1.1)}
-  .zap svg{width:32px;height:32px;fill:#fff}
-  @keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--sage);color:var(--ivory);font-size:11px;letter-spacing:.22em;text-transform:uppercase;box-shadow:0 18px 40px -16px rgba(47,61,51,.6);transform:translateY(calc(100% + 60px));transition:transform .9s var(--ease)}
+.fab.show{transform:none}
+.fab svg{width:16px;height:16px;fill:currentColor}
 
-  /* revelar ao rolar */
-  .js .rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-  .js .rv.visivel{opacity:1;transform:none}
-  .js .rv:nth-child(2){transition-delay:.08s}.js .rv:nth-child(3){transition-delay:.16s}
-  .js .rv:nth-child(4){transition-delay:.24s}.js .rv:nth-child(5){transition-delay:.32s}.js .rv:nth-child(6){transition-delay:.4s}
-
-  @media (max-width:900px){
-    .menu{display:none}
-    .hero-grid,.sobre-grid,.local{grid-template-columns:1fr}
-    .vis{display:none}
-    #hero{min-height:auto;padding:130px 0 100px}
-    .grid3{grid-template-columns:1fr 1fr}
-    .difs{grid-template-columns:1fr}
-    section{padding:76px 0}
-    .galeria{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
-    .depo{padding:34px 24px}
-  }
-  @media (max-width:560px){ .grid3{grid-template-columns:1fr} .btn{width:100%;justify-content:center} .marca{font-size:1rem} }
-  @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-    .entra,.js .rv{opacity:1!important;transform:none!important}
-  }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .iris{display:none}.hero .seal .disc{clip-path:none!important}
+  .hero h1 .l>span,.ln>span{transform:none!important}
+  .soft,.nav,.hero p.sub,.hero .meta{opacity:1!important;transform:none!important}
+  .green .quoteBig .w{opacity:1!important}
+}
 </style>
 </head>
 <body>
-<div class="demo">Demonstração gratuita criada por <b>João Vitor · Sites para negócios locais</b> para Espaço das meninas JP · não é o site oficial</div>
+<div class="paper"></div><div class="glow"></div>
+<div class="cur"></div>
 
-<nav id="nav">
-  <div class="wrap">
-    <a href="#hero" class="marca"><img class="logo" src="logo.jpg" alt="Logo Espaço das meninas JP"><span>Espaço das meninas JP</span></a>
-    <div class="menu">
-      <a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#avaliacoes">Avaliações</a><a href="#local">Onde estamos</a>
-      <a class="btn-nav" href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Fale conosco</a>
-    </div>
-  </div>
+<div class="iris" id="iris" aria-hidden="true">
+  <svg viewBox="-110 -110 220 220"><circle id="ringIntro" r="100" transform="rotate(-90)"/></svg>
+  <span class="name" id="irisName">Espaço das Meninas</span>
+</div>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="#topo"><img src="img/logo-mini.png" alt=""><span>Espaço das Meninas</span></a>
+  <ul>
+    <li><a href="#essencia">Essência</a></li>
+    <li><a href="#cuidados">Cuidados</a></li>
+    <li><a href="#espaco">O espaço</a></li>
+    <li><a href="#visite">Visite</a></li>
+  </ul>
+  <a class="btn line" href="#" data-wa>Agendar</a>
 </nav>
 
-<header id="hero">
-  <div class="blob b1" data-par="0.25"></div><div class="blob b2" data-par="-0.15"></div><div class="blob b3" data-par="0.1"></div>
-  <div class="wrap hero-grid">
-    <div>
-      <span class="selo entra d1"><img src="logo.jpg" alt=""><i></i>Jardim da Penha, Vitória</span>
-      <h1 class="entra d2">Unhas bem cuidadas em Jardim <em>da Penha</em></h1>
-      <p class="sub entra d3">Cuide das suas unhas perto de casa ou do trabalho, com um atendimento que escuta suas preferências.</p>
-      <div class="botoes entra d4">
-        <a class="btn btn-pri" href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Consultar horários</a>
-        <a class="btn btn-sec" href="#servicos">Ver serviços</a>
-      </div>
-      
-      <div class="prova entra d5">
-        <span class="estrelas">★★★★★</span>
-        <span><b>5,0</b> no Google · 48 avaliações</span>
-      </div>
-      
+<header class="hero" id="topo">
+  <div class="copy">
+    <span class="eyebrow">Salão de beleza · Jardim da Penha</span>
+    <h1><span class="l"><span>Um tempo</span></span><span class="l"><span>só seu,</span></span><span class="l"><span><em>com carinho.</em></span></span></h1>
+    <p class="sub">No Edifício Garden Center, em Jardim da Penha, o Espaço das Meninas cuida de você com atenção, sem pressa e com aquele acolhimento que faz a gente querer voltar.</p>
+    <div class="meta">
+      <a class="btn" href="#" data-wa>Agendar meu horário <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <div class="stars"><b>5,0</b><i>★★★★★</i><span>48 avaliações no Google</span></div>
     </div>
-    <div class="vis entra d6">
-      <div class="moldura">
-        
-        <div class="foto-hero" style="background-image:url('https://lh3.googleusercontent.com/grass-cs/AABkmLdzTOIgfZTrVpXk6AHZ83Dl8aapkNgvLr8JnkhhHKP_25Gr1QLDA1kC_9goRksLRmlbgF01WbtA6rzfmnv-aQf0AooZx-Wr60KtniK1dRuuuWB-Qgf_OhYnEGuSvP9GKt_A8IjPB-hUYD46=w1200-h900-k-no')"></div>
-        
-        <div class="selo-logo"><img src="logo.jpg" alt="Logo Espaço das meninas JP"></div>
-        <div class="flutua"><span class="estrelas" style="font-size:.95rem">★</span><b>5,0</b> de nota dos clientes</div>
-      </div>
-    </div>
+  </div>
+  <div class="seal">
+    <div class="disc" id="disc"><img src="img/logo.webp" alt="Placa com a logo do Espaço das Meninas: borboleta dourada e o monograma EM"></div>
+    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="97" id="ringHero"/>
+      <g class="orbit"><path id="arc" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0" fill="none"/>
+      <text><textPath href="#arc">Espaço das Meninas · Jardim da Penha · Vitória · Espaço das Meninas · Jardim da Penha · </textPath></text></g>
+    </svg>
   </div>
 </header>
 
-<div class="faixa" aria-hidden="true">
-  <div class="trilho">
-    <span>💅 Manicure</span><span>🦶 Pedicure</span><span>🎨 Esmaltação tradicional</span><span>✨ Esmaltação em gel</span><span>🌸 Decoração de unhas</span><span>📏 Alongamento de unhas</span><span>💅 Manicure</span><span>🦶 Pedicure</span><span>🎨 Esmaltação tradicional</span><span>✨ Esmaltação em gel</span><span>🌸 Decoração de unhas</span><span>📏 Alongamento de unhas</span>
+<section class="green scene" id="essencia">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Essência</span>
+      <p class="quoteBig" id="qb" style="margin-top:30px">“Sempre que vou à Dani, sou muito bem atendida. Ela oferece um atendimento excelente, humanizado e acolhedor, sempre com muita atenção.”</p>
+      <p class="lead soft" style="margin-top:30px">Palavras de uma cliente, numa das 48 avaliações que dão ao Espaço das Meninas a nota máxima no Google.</p>
+    </div>
+    <figure class="arch soft" data-par><img src="img/placa2.webp" alt="Placa do Espaço das Meninas sobre o jardim vertical" loading="lazy"></figure>
   </div>
-</div>
+</section>
 
-
-<div class="wrap numeros">
-  <div class="num rv"><strong><em data-conta="5.0" data-dec="1">5,0</em>★</strong><small>Nota no Google</small></div>
-  <div class="num rv"><strong><em data-conta="48">48</em>+</strong><small>Avaliações de clientes</small></div>
-  <div class="num rv"><strong><em data-conta="6">6</em></strong><small>Serviços para você</small></div>
-  <div class="num rv"><strong style="font-size:1.6rem;padding:6px 0">📍 Jardim da Penha</strong><small>Vitória - ES</small></div>
-</div>
-
-
-<section id="servicos">
+<section class="cares scene" id="cuidados">
   <div class="wrap">
-    <span class="tag rv">O que fazemos</span>
-    <h2 class="tit rv">Serviços</h2>
-    <p class="lead-txt rv">Cuide das suas unhas perto de casa ou do trabalho, com um atendimento que escuta suas preferências.</p>
-    <div class="grid3">
-      
-      <div class="card rv"><div class="ic">💅</div><h3>Manicure</h3><p>Cuide das unhas das mãos com o formato e o acabamento que você prefere.</p></div>
-      
-      <div class="card rv"><div class="ic">🦶</div><h3>Pedicure</h3><p>Cuide das unhas dos pés com atenção ao corte e ao acabamento.</p></div>
-      
-      <div class="card rv"><div class="ic">🎨</div><h3>Esmaltação tradicional</h3><p>Escolha uma cor para o dia a dia ou para uma ocasião especial.</p></div>
-      
-      <div class="card rv"><div class="ic">✨</div><h3>Esmaltação em gel</h3><p>Uma opção para quem busca manter a cor e o brilho por mais tempo.</p></div>
-      
-      <div class="card rv"><div class="ic">🌸</div><h3>Decoração de unhas</h3><p>Escolha desenhos e detalhes que combinem com seu estilo.</p></div>
-      
-      <div class="card rv"><div class="ic">📏</div><h3>Alongamento de unhas</h3><p>Converse sobre as opções para ganhar comprimento no formato que você gosta.</p></div>
-      
-    </div>
-  </div>
-</section>
-
-<section id="sobre" class="sobre">
-  <div class="wrap sobre-grid">
-    <div class="rv">
-      <span class="tag">Quem somos</span>
-      <h2 class="tit">Seu momento de cuidar das unhas</h2>
-      <p class="lead-txt">O Espaço das meninas JP é uma esmalteria em Jardim da Penha, em Vitória (ES). A gente conversa com você sobre o formato, a cor e o acabamento que você gosta para cuidar das suas unhas do seu jeito.</p>
-      <div class="botoes" style="margin-top:30px"><a class="btn btn-pri" href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Consultar horários</a></div>
-    </div>
-    <div class="difs">
-      <div class="dif rv"><h3>Recepção acolhedora</h3><p>Você pode ficar à vontade para perguntar e decidir o que quer fazer.</p></div><div class="dif rv"><h3>Escuta desde o início</h3><p>A gente conversa sobre suas preferências antes de começar.</p></div><div class="dif rv"><h3>Atenção ao acabamento</h3><p>O cuidado aparece nos detalhes, do formato das unhas à aplicação do esmalte.</p></div><div class="dif rv"><h3>Cuidado perto de você</h3><p>Se você mora ou trabalha em Jardim da Penha, fica mais fácil encaixar a visita na rotina.</p></div>
-    </div>
-  </div>
-</section>
-
-
-
-
-<section id="avaliacoes">
-  <div class="wrap" style="text-align:center">
-    <span class="tag rv">Quem já é cliente</span>
-    <h2 class="tit rv">O que dizem no Google</h2>
-    <div class="carrossel rv">
-      <div class="slides">
-        <div class="depo"><span class="estrelas">★★★★★</span><p>Sempre que vou à Dani, sou muito bem atendida. Ela oferece um atendimento excelente, humanizado e acolhedor, sempre com muita atenção.</p><small>Avaliação pública no Google</small></div>
+    <div class="head">
+      <div>
+        <span class="eyebrow">Cuidados</span>
+        <h2 class="h2 split" style="margin-top:22px"><span class="ln"><span>Pequenos rituais,</span></span><span class="ln"><span><em>grandes cuidados.</em></span></span></h2>
       </div>
+      <p class="lead soft">Um espaço pensado para você chegar, relaxar e sair se sentindo linda.</p>
     </div>
-    
+    <div class="cards">
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 32 32"><path d="M12 4h8v6l2 4v12a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V14l2-4Z"/><path d="M10 16h12"/></svg></div><h3>Mãos &amp; pés</h3><p>Manicure e pedicure com capricho em cada detalhe.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 32 32"><path d="M10 26c0-8 2-14 6-20 4 6 6 12 6 20"/><path d="M12 20h8"/></svg></div><h3>Alongamento</h3><p>Unhas bonitas e duradouras, do seu jeito.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 32 32"><path d="M5 16c4-5 18-5 22 0"/><path d="M8 20c3-2 13-2 16 0"/></svg></div><h3>Sobrancelhas</h3><p>Design que valoriza o seu rosto.</p></div>
+      <div class="card soft"><div class="ic"><svg viewBox="0 0 32 32"><path d="M16 5c3 5 9 7 9 13a9 9 0 0 1-18 0c0-6 6-8 9-13Z"/></svg></div><h3>Cuidados</h3><p>Momentos para você se sentir bem por inteiro.</p></div>
+    </div>
+    <p class="note">Serviços de exemplo nesta demonstração. A lista completa e os valores são confirmados com o Espaço das Meninas.</p>
   </div>
 </section>
 
+<section class="wrap">
+  <div class="nums">
+    <div class="soft"><div class="n" data-count="5" data-dec="1">0</div><small>Nota no Google</small></div>
+    <div class="soft"><div class="n" data-count="48">0</div><small>Avaliações de clientes</small></div>
+    <div class="soft"><div class="n"><em>♡</em></div><small>Atendimento humanizado</small></div>
+  </div>
+</section>
 
-<section id="faq" style="padding-top:0">
-  <div class="wrap" style="text-align:center">
-    <span class="tag rv">Dúvidas</span>
-    <h2 class="tit rv">Perguntas frequentes</h2>
-    <div class="faq" style="text-align:left">
-      <details class="rv"><summary>Onde fica o Espaço das meninas JP?</summary><p>A esmalteria fica no bairro Jardim da Penha, em Vitória (ES).</p></details><details class="rv"><summary>Como faço para marcar um horário?</summary><p>Use o botão de contato para consultar os horários e confirmar a disponibilidade do serviço que você procura.</p></details><details class="rv"><summary>Posso levar uma foto de referência?</summary><p>Pode, sim. Mostre a foto para conversar sobre os detalhes que você gostou e as opções para suas unhas.</p></details><details class="rv"><summary>Qual a diferença entre esmaltação tradicional e em gel?</summary><p>O esmalte tradicional seca ao ar. O esmalte em gel é curado em cabine e costuma manter a cor e o brilho por mais tempo.</p></details>
+<section class="scene" id="espaco">
+  <div class="wrap">
+    <span class="eyebrow">O espaço</span>
+    <h2 class="h2 split" style="margin-top:22px"><span class="ln"><span>Verde, dourado</span></span><span class="ln"><span><em>e acolhedor.</em></span></span></h2>
+    <div class="duo">
+      <figure class="soft" data-lb="img/placa.webp"><img src="img/placa.webp" alt="Placa iluminada do Espaço das Meninas no jardim vertical" loading="lazy"><figcaption>A nossa placa</figcaption></figure>
+      <figure class="soft" data-lb="img/placa2.webp"><img src="img/placa2.webp" alt="Placa do Espaço das Meninas com a borboleta dourada" loading="lazy"><figcaption>Jardim vertical</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="local" style="padding-top:0">
-  <div class="wrap local">
-    <div class="info">
-      <span class="tag rv">Onde estamos</span>
-      <h2 class="tit rv">Venha nos visitar</h2>
-      <div class="rv"><span>📍</span><span>Edifício Garden Center - Av. Anísio Fernandes Coelho, 1025 - Sl 104 - Jardim da Penha, Vitória - ES, 29060-670</span></div>
-      <div class="rv"><span>📞</span><span>027997338062</span></div>
-      <div class="rv"><span>💬</span><a href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" style="color:var(--pri);font-weight:600">Chamar no WhatsApp</a></div>
+<section class="loc scene" id="visite">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Visite</span>
+      <h2 class="h2 split" style="margin-top:22px"><span class="ln"><span>Em Jardim</span></span><span class="ln"><span><em>da Penha.</em></span></span></h2>
+      <dl class="soft">
+        <div><dt>Endereço</dt><dd>Edifício Garden Center, sala 104<br>Av. Anísio Fernandes Coelho, 1025<br>Jardim da Penha, Vitória · ES</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="tel:+5527997338062">(27) 99733-8062</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/espacodasmeninasjp/" target="_blank" rel="noopener">@espacodasmeninasjp</a></dd></div>
+      </dl>
     </div>
-    <iframe class="rv" loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Espa%C3%A7o%20das%20meninas%20JP%2C%20Edif%C3%ADcio%20Garden%20Center%20-%20Av.%20An%C3%ADsio%20Fernandes%20Coelho%2C%201025%20-%20Sl%20104%20-%20Jardim%20da%20Penha%2C%20Vit%C3%B3ria%20-%20ES%2C%2029060-670&z=16&output=embed"></iframe>
+    <div class="map soft"><iframe title="Mapa do Espaço das Meninas" loading="lazy" src="https://maps.google.com/maps?q=Espa%C3%A7o%20das%20meninas%20JP%2C%20Av.%20An%C3%ADsio%20Fernandes%20Coelho%2C%201025%2C%20Jardim%20da%20Penha%2C%20Vit%C3%B3ria&z=16&output=embed"></iframe></div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap final rv">
-    <img src="logo.jpg" alt="Logo Espaço das meninas JP">
-    <h2>Reserve um tempo para você</h2>
-    <p>Fale com a gente para encontrar um horário que caiba na sua rotina.</p>
-    <a class="btn btn-pri" href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">💬 Consultar horários</a>
+<section class="fin scene">
+  <div class="wrap">
+    <img class="mono soft" src="img/logo-mini.png" alt="">
+    <h2 class="h2 split"><span class="ln"><span>Reserve o seu</span></span><span class="ln"><span><em>momento.</em></span></span></h2>
+    <p class="lead soft">Chame no WhatsApp, escolha o melhor horário e venha se cuidar com a gente.</p>
+    <div class="soft"><a class="btn" href="#" data-wa>Agendar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
 <footer>
-  <div class="marca-rod"><img src="logo.jpg" alt="Logo Espaço das meninas JP">Espaço das meninas JP</div><br>
-  © 2026 Espaço das meninas JP · Vitória - ES<br>Demonstração por João Vitor · Sites para negócios locais
+  <span class="b">Espaço das Meninas</span>
+  <span>Jardim da Penha · Vitória · ES</span>
+  <span class="sig">Demonstração por <b>João Vitor</b> · Sites para negócios locais</span>
 </footer>
 
-<a class="zap" href="https://wa.me/5527997338062?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Espa%C3%A7o%20das%20meninas%20JP%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="WhatsApp">
-  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.1 16 5.1s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
-</a>
+<a class="fab" href="#" data-wa aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar</a>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><img id="lbImg" alt=""><button aria-label="Fechar">✕</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 (function(){
-  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // nav que muda ao rolar
-  var nav = document.getElementById('nav');
-  function aoRolar(){ nav.classList.toggle('rolou', scrollY > 40); }
-  addEventListener('scroll', aoRolar, {passive:true}); aoRolar();
+  var WA = "https://wa.me/5527997338062?text=" + encodeURIComponent("Oi! Vi o site do Espaço das Meninas e quero agendar um horário.");
+  document.querySelectorAll("[data-wa]").forEach(function(a){ a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // contadores animados
-  function contar(el){
-    var alvo = parseFloat(el.dataset.conta), dec = +(el.dataset.dec || 0), t0 = null, dur = 1600;
-    if (calmo || !alvo) return;
-    function passo(t){
-      if(!t0) t0 = t;
-      var k = Math.min(1, (t - t0) / dur), v = alvo * (1 - Math.pow(1 - k, 3));
-      el.textContent = v.toFixed(dec).replace('.', ',');
-      if (k < 1) requestAnimationFrame(passo);
-    }
-    requestAnimationFrame(passo);
+  var nav = document.getElementById("nav"), fab = document.querySelector(".fab");
+  function sc(){ var y = scrollY; nav.classList.toggle("solid", y > 40); fab.classList.toggle("show", y > innerHeight * .7); }
+  addEventListener("scroll", sc, {passive:true}); sc();
+
+  if (matchMedia("(hover:hover) and (pointer:fine)").matches && !reduce) {
+    var c = document.querySelector(".cur"), x=0,y=0,cx=0,cy=0;
+    addEventListener("mousemove", function(e){ x=e.clientX; y=e.clientY; c.style.opacity=1; });
+    (function l(){ cx+=(x-cx)*.15; cy+=(y-cy)*.15; c.style.transform="translate("+cx+"px,"+cy+"px)"; requestAnimationFrame(l); })();
+    document.querySelectorAll("a,button,.card,figure").forEach(function(el){
+      el.addEventListener("mouseenter", function(){ c.classList.add("hover"); });
+      el.addEventListener("mouseleave", function(){ c.classList.remove("hover"); });
+    });
   }
 
-  // revelar seções ao rolar
-  var itens = document.querySelectorAll('.rv');
-  if ('IntersectionObserver' in window && !calmo){
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if (!e.isIntersecting) return;
-        e.target.classList.add('visivel');
-        e.target.querySelectorAll('[data-conta]').forEach(contar);
-        io.unobserve(e.target);
-      });
-    }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
-    itens.forEach(function(el){ io.observe(el); });
-  } else { itens.forEach(function(el){ el.classList.add('visivel'); }); }
+  var lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg");
+  document.querySelectorAll("[data-lb]").forEach(function(f){ f.addEventListener("click", function(){ lbImg.src = f.dataset.lb; lbImg.alt = f.querySelector("img").alt; lb.classList.add("open"); }); });
+  lb.addEventListener("click", function(){ lb.classList.remove("open"); });
+  addEventListener("keydown", function(e){ if (e.key === "Escape") lb.classList.remove("open"); });
 
-  // parallax suave no hero
-  if (!calmo){
-    var blobs = document.querySelectorAll('[data-par]');
-    addEventListener('scroll', function(){
-      var y = scrollY; if (y > 900) return;
-      blobs.forEach(function(b){ b.style.translate = '0 ' + (y * b.dataset.par) + 'px'; });
-    }, {passive:true});
-  }
+  var qb = document.getElementById("qb");
+  qb.innerHTML = qb.textContent.split(/\s+/).map(function(w){ return '<span class="w">'+w+'</span>'; }).join(" ");
 
-  // carrossel automático das avaliações
-  var slides = document.querySelector('.slides'), pontos = document.querySelectorAll('.pontos button');
-  if (slides && pontos.length > 1){
-    var i = 0, n = pontos.length, timer;
-    function ir(k){ i = (k + n) % n; slides.style.transform = 'translateX(' + (-100 * i) + '%)';
-      pontos.forEach(function(p, j){ p.classList.toggle('ativo', j === i); }); }
-    function auto(){ clearInterval(timer); if (!calmo) timer = setInterval(function(){ ir(i + 1); }, 5500); }
-    pontos.forEach(function(p, j){ p.addEventListener('click', function(){ ir(j); auto(); }); });
-    auto();
-  }
+  function count(el){ var to=parseFloat(el.dataset.count), d=+(el.dataset.dec||0);
+    if (reduce || !window.gsap) { el.textContent = to.toFixed(d).replace(".", ","); return; }
+    var o={v:0}; gsap.to(o,{v:to,duration:2.2,ease:"power3.out",onUpdate:function(){ el.textContent=o.v.toFixed(d).replace(".", ","); }}); }
+
+  if (reduce || !window.gsap) { document.getElementById("iris").remove(); document.querySelectorAll("[data-count]").forEach(count); return; }
+  gsap.registerPlugin(ScrollTrigger);
+
+  // ABERTURA: anel dourado se desenha, nome surge, íris se abre
+  var ring = document.getElementById("ringIntro"), L = 2 * Math.PI * 100;
+  gsap.set(ring, {strokeDasharray:L, strokeDashoffset:L});
+  var rh = document.getElementById("ringHero"), LH = 2 * Math.PI * 97;
+  gsap.set(rh, {strokeDasharray:LH, strokeDashoffset:LH});
+  gsap.set(".hero h1 .l>span", {yPercent:110, y:0});
+  var tl = gsap.timeline({defaults:{ease:"expo.out"}});
+  tl.to(ring, {strokeDashoffset:0, duration:1.6, ease:"power2.inOut"})
+    .fromTo("#irisName", {opacity:0, letterSpacing:".6em"}, {opacity:1, letterSpacing:".3em", duration:1.2}, .5)
+    .to("#irisName", {opacity:0, duration:.5, ease:"power2.in"}, 1.9)
+    .to("#iris", {clipPath:"circle(0% at 50% 50%)", duration:1.3, ease:"expo.inOut"}, 2.0)
+    .set("#iris", {display:"none"})
+    .to("#disc", {clipPath:"circle(50% at 50% 50%)", duration:1.6, ease:"expo.inOut"}, 2.3)
+    .fromTo("#disc img", {scale:1.3}, {scale:1, duration:2.4}, 2.3)
+    .to(rh, {strokeDashoffset:0, duration:2, ease:"power2.inOut"}, 2.6)
+    .to(".hero h1 .l>span", {yPercent:0, duration:1.3, stagger:.12}, 2.6)
+    .to(".hero p.sub", {opacity:1, duration:1.2}, 3.2)
+    .to(".hero .meta, .nav", {opacity:1, duration:1.2}, 3.4);
+  gsap.set("#iris", {clipPath:"circle(75% at 50% 50%)"});
+
+  gsap.to(".hero .seal", {yPercent:-10, ease:"none", scrollTrigger:{trigger:".hero", start:"top top", end:"bottom top", scrub:true}});
+
+  gsap.utils.toArray(".ln>span").forEach(function(s){ gsap.set(s,{yPercent:110, y:0}); });
+  document.querySelectorAll(".split").forEach(function(t){
+    gsap.to(t.querySelectorAll(".ln>span"), {yPercent:0, duration:1.3, ease:"expo.out", stagger:.12, scrollTrigger:{trigger:t, start:"top 85%"}});
+  });
+  gsap.utils.toArray(".soft").forEach(function(el){ gsap.to(el,{opacity:1,y:0,duration:1.3,ease:"expo.out",scrollTrigger:{trigger:el,start:"top 90%"}}); });
+  gsap.utils.toArray("[data-par] img").forEach(function(im){ gsap.fromTo(im,{yPercent:-10},{yPercent:0,ease:"none",scrollTrigger:{trigger:im.parentNode,start:"top bottom",end:"bottom top",scrub:true}}); });
+  gsap.to("#qb .w", {opacity:1, stagger:.08, ease:"none", scrollTrigger:{trigger:"#qb", start:"top 80%", end:"bottom 50%", scrub:true}});
+  document.querySelectorAll("[data-count]").forEach(function(el){ ScrollTrigger.create({trigger:el,start:"top 85%",once:true,onEnter:function(){count(el);}}); });
 })();
 </script>
 </body>
